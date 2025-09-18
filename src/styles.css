@@ -1,0 +1,128 @@
+:root {
+  --accent: #0b5cff;
+  --muted: #666;
+  --bg: #fff;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.wrap {
+  padding: 28px;
+  width: 800px;
+  box-sizing: border-box;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto,
+    "Helvetica Neue", Arial;
+}
+.row {
+  margin: 12px 0;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+input[type="text"],
+input:not([type]) {
+  width: 600px !important;
+  padding: 10px 14px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  box-sizing: border-box;
+  font-family: inherit;
+}
+.get-row {
+  flex-direction: column;
+  align-items: flex-start;
+}
+.get-row .input-section {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.get-row .get-result {
+  margin-top: 12px;
+  width: 600px;
+  padding: 10px 14px;
+  background: #2563eb;
+  border-radius: 6px;
+  border: 1px solid #1d4ed8;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  box-sizing: border-box;
+  font-size: 14px;
+  color: white;
+}
+.muted {
+  color: #333;
+}
+
+.get-result .muted {
+  color: #e0e7ff;
+}
+
+.linkedlist-row {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  max-width: 100%;
+}
+.node {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #fafafa;
+}
+.node .node-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.node .node-index {
+  font-size: 12px;
+  color: #000;
+}
+.node .node-value {
+  font-weight: 600;
+  color: #000;
+}
+.node .node-actions {
+  margin-left: 8px;
+}
+.node .arrow {
+  margin-left: 6px;
+  margin-right: 6px;
+  color: var(--muted);
+}
+.node.selected {
+  border-color: var(--accent);
+  box-shadow: 0 2px 6px rgba(11, 92, 255, 0.12);
+}
+.result-badge {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 4px 8px;
+  background: #1e40af;
+  color: white;
+  border-radius: 4px;
+  font-weight: 500;
+}
+
+button {
+  cursor: pointer;
+}
+
+@media (max-width: 480px) {
+  .linkedlist-row {
+    gap: 8px;
+  }
+}
